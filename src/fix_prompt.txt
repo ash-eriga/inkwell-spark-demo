@@ -1,0 +1,10 @@
+Inkwell Rust CLI bug: `inkwell run A -p B` silently discards A and runs B on the GPU.
+Inside parse_run_opts (returns Result<CliRunOpts, CliError>), prompt is &mut Option<String>.
+Complete the missing guard so a duplicate prompt returns CliError::Usage(String) and a single prompt still works:
+    "--prompt" | "-p" => {
+        /* INSERT */
+        *prompt = Some(next_val(args, &mut index, arg)?);
+    }
+Return only the Rust code for INSERT in a rust code fence. Keep it brief.
+CliError::Usage holds a String: convert the literal message with .to_string().
+The Option can be tested directly with prompt.is_some().
