@@ -1,0 +1,11 @@
+{
+  "result_json": "results/low-thinkingless-1234.json",
+  "extracted_arm": "            \"--prompt\" | \"-p\" => {\n                if prompt.is_some() {\n                    return Err(CliError::Usage(String::from(\"prompt already provided\")));\n                }\n                *prompt = Some(next_val(args, &mut index, arg)?);\n            }",
+  "exit": 0,
+  "test_result": "test result: ok. 112 passed; 0 failed; 2 ignored; 0 measured; 0 filtered out; finished in 1.50s",
+  "regression_tests": [
+    "test cmd::tests::reject_duplicate_prompt ... ok",
+    "test cmd::tests::valid_single_prompt ... ok"
+  ],
+  "log": "results/low-thinkingless-tests.txt"
+}
