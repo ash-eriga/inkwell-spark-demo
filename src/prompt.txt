@@ -1,0 +1,14 @@
+Inkwell's Rust CLI has a real bug: `inkwell run A -p B` accepts both prompts, loads the model, runs B on the GPU, and exits 0; A is silently discarded.
+
+In parse_run_opts(args, prompt: &mut Option<String>):
+- a positional value sets *prompt = Some(other.to_owned()) only when prompt.is_none() and !other.starts_with('-');
+- the "--prompt" | "-p" arm unconditionally runs *prompt = Some(next_val(args, &mut index, arg)?);
+- after the loop, sources = usize::from(prompt.is_some()) + usize::from(prompt_file.is_some()) + usize::from(read_stdin), and sources > 1 returns CliError::Usage.
+
+Which is the smallest correct fix that makes `inkwell run A -p B` fail with CliError::Usage while keeping `inkwell run A` and `inkwell run -p B` working?
+A. Before assigning in the "--prompt" | "-p" arm, return CliError::Usage when prompt.is_some().
+B. Before assigning in the "--prompt" | "-p" arm, return CliError::Usage when prompt.is_none().
+C. Change the positional branch condition to prompt.is_some().
+D. Remove the positional branch and rely on the final sources check.
+
+Answer with one letter and a short reason.

@@ -1,0 +1,32 @@
+thinkingless fenced_rust: True tokens: 65 seconds: 31.05
+"--prompt" | "-p" => {
+    if prompt.is_some() {
+        return Err(CliError::Usage("prompt already supplied".to_string()));
+    }
+    *prompt = Some(next_val(args, &mut index, arg)?);
+}
+base fenced_rust: True tokens: 65 seconds: 33.18
+"--prompt" | "-p" => {
+    if prompt.is_some() {
+        return Err(CliError::Usage("prompt already supplied".to_string()));
+    }
+    *prompt = Some(next_val(args, &mut index, arg)?);
+}
+canonical patch:
+--- a/inkwell-cli/src/cmd/args.rs
++++ b/inkwell-cli/src/cmd/args.rs
+@@ -178,7 +178,12 @@
+                     .map_err(|error| CliError::Usage(error.to_string()))?;
+             }
+             "--system" => opts.system = Some(next_val(args, &mut index, arg)?),
+-            "--prompt" | "-p" => *prompt = Some(next_val(args, &mut index, arg)?),
++            "--prompt" | "-p" => {
++                if prompt.is_some() {
++                    return Err(CliError::Usage("prompt already supplied".to_string()));
++                }
++                *prompt = Some(next_val(args, &mut index, arg)?);
++            }
+             "--prompt-file" => opts.prompt_file = Some(next_val(args, &mut index, arg)?),
+             "--stdin" => opts.read_stdin = true,
+             "--strict-eval" => opts.strict_eval = true,
+

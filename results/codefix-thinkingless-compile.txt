@@ -1,0 +1,19 @@
+# Exact Thinkingless code-fix output inserted into the braced --prompt arm
+# Command: CUDA_HOME=... INKWELL_NVCC_CXX=... cargo test --locked -p inkwell-cli --features server
+error[E0308]: mismatched types
+   --> inkwell-cli/src/cmd/args.rs:183:48
+    |
+183 |                     return Err(CliError::Usage("duplicate prompt"));
+    |                                --------------- ^^^^^^^^^^^^^^^^^^ expected `String`, found `&str`
+    |                                |
+    |                                arguments to this enum variant are incorrect
+    |
+note: tuple variant defined here
+   --> inkwell-cli/src/main.rs:66:5
+    |
+ 66 |     Usage(String),
+    |     ^^^^^
+help: try using a conversion method
+    |
+183 |                     return Err(CliError::Usage("duplicate prompt".to_string()));
+# Exit status: 101 (compile failed)

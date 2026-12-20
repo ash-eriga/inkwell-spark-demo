@@ -1,0 +1,14 @@
+{
+  "case": "reverse",
+  "args": [
+    "-p",
+    "Reply only BETA",
+    "Reply only ALPHA"
+  ],
+  "exit": 2,
+  "answer": "",
+  "stderr": "inkwell: unknown flag Reply only ALPHA; try `inkwell --help`",
+  "seconds": 0.013,
+  "peak_observed_mib": null,
+  "samples": []
+}

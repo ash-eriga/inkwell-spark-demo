@@ -1,0 +1,6 @@
+Inkwell Rust CLI silently overwrites a positional prompt when -p follows it.
+Replace this match arm in parse_run_opts (returns Result<CliRunOpts, CliError>):
+"--prompt" | "-p" => *prompt = Some(next_val(args, &mut index, arg)?),
+Here prompt: &mut Option<String>. Reject an already supplied prompt with
+CliError::Usage(String), otherwise keep the existing next_val call.
+Return only the replacement match arm in a rust code fence.

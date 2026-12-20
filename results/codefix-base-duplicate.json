@@ -1,0 +1,14 @@
+{
+  "case": "duplicate",
+  "args": [
+    "Reply only ALPHA",
+    "-p",
+    "Reply only BETA"
+  ],
+  "exit": 2,
+  "answer": "",
+  "stderr": "inkwell: `--prompt` can only be specified once; try `inkwell --help`",
+  "seconds": 0.007,
+  "peak_observed_mib": null,
+  "samples": []
+}

@@ -1,0 +1,3 @@
+warning: inkwell-cuda@0.2.0: ch2nopless: CuAssembler unavailable; MoE gemv uses the clang-built kernel
+   Compiling inkwell-cli v0.2.0 (/tmp/hack-inkwell-baseline/inkwell-cli)
+    Finished `release` profile [optimized] target(s) in 16.34s
