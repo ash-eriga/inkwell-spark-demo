@@ -38,26 +38,28 @@ lines = [
     ("This image is generated from the live capture JSON, not from a replayed recording.", "#8b949e", False),
 ]
 
-width = 1200
-line_height = 29
+width = 1120
+line_height = 28
 wrapped = []
 for text, color, bold in lines:
-    if text and len(text) > 86:
-        pieces = textwrap.wrap(text, width=86, subsequent_indent="  ")
+    if text and len(text) > 84:
+        pieces = textwrap.wrap(text, width=84, subsequent_indent="  ")
         wrapped.extend((piece, color, bold) for piece in pieces)
     else:
         wrapped.append((text, color, bold))
-height = 90 + line_height * len(wrapped)
+top_pad = 92
+bottom_pad = 54
+height = top_pad + line_height * len(wrapped) + bottom_pad
 parts = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}">',
          f'<rect width="100%" height="100%" fill="#0d1117"/>',
-         '<rect x="24" y="24" width="1152" height="' + str(height - 48) + '" rx="14" fill="#161b22" stroke="#30363d"/>',
+         '<rect x="24" y="24" width="' + str(width - 48) + '" height="' + str(height - 48) + '" rx="14" fill="#161b22" stroke="#30363d"/>',
          '<circle cx="52" cy="52" r="7" fill="#ff7b72"/><circle cx="74" cy="52" r="7" fill="#d29922"/><circle cx="96" cy="52" r="7" fill="#3fb950"/>']
-y = 96
+y = top_pad
 for text, color, bold in wrapped:
     if text:
         esc = html.escape(text)
         weight = ' font-weight="700"' if bold else ''
-        parts.append(f'<text x="52" y="{y}" fill="{color}" font-family="DejaVu Sans Mono, monospace" font-size="20"{weight}>{esc}</text>')
+        parts.append(f'<text x="52" y="{y}" fill="{color}" font-family="DejaVu Sans Mono, monospace" font-size="18"{weight}>{esc}</text>')
     y += line_height
 parts.append('</svg>')
 svg = "\n".join(parts)

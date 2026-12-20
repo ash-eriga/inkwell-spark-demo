@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="620" viewBox="0 0 1040 620">
+<rect width="100%" height="100%" fill="#0d1117"/>
+<rect x="24" y="24" width="992" height="572" rx="14" fill="#161b22" stroke="#30363d"/>
+<circle cx="52" cy="52" r="7" fill="#ff7b72"/>
+<circle cx="74" cy="52" r="7" fill="#d29922"/>
+<circle cx="96" cy="52" r="7" fill="#3fb950"/>
+<text x="122" y="57" fill="#8b949e" font-family="DejaVu Sans Mono, monospace" font-size="16">inkwell-thinkingless / 3-seed local comparison</text>
+<line x1="24" y1="74" x2="1016" y2="74" stroke="#30363d"/>
+<text x="52" y="114" fill="#7ee787" font-family="DejaVu Sans Mono, monospace" font-size="21" font-weight="700">Inkwell duplicate-prompt bug · Spark-X2.6-4B vs Thinkingless</text>
+<text x="52" y="142" fill="#8b949e" font-family="DejaVu Sans Mono, monospace" font-size="16">FP16 · GTX 1060 6 GB · high effort · T=1.0 · top-p=0.95 · top-k=0</text>
+<text x="52" y="184" text-anchor="start" fill="#8b949e" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="700">SEED</text>
+<text x="132" y="184" text-anchor="start" fill="#8b949e" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="700">MODEL</text>
+<text x="430" y="184" text-anchor="end" fill="#8b949e" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="700">REASONING</text>
+<text x="555" y="184" text-anchor="end" fill="#8b949e" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="700">TOTAL</text>
+<text x="715" y="184" text-anchor="end" fill="#8b949e" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="700">GENERATION</text>
+<text x="810" y="184" text-anchor="middle" fill="#8b949e" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="700">ANS</text>
+<text x="965" y="184" text-anchor="end" fill="#8b949e" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="700">CUT</text>
+<line x1="52" y1="196" x2="988" y2="196" stroke="#30363d"/>
+<text x="52" y="226" text-anchor="start" fill="#8b949e" font-family="DejaVu Sans Mono, monospace" font-size="18">1234</text>
+<text x="132" y="226" text-anchor="start" fill="#7ee787" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700">Thinkingless</text>
+<text x="430" y="226" text-anchor="end" fill="#7ee787" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700">697</text>
+<text x="555" y="226" text-anchor="end" fill="#e6edf3" font-family="DejaVu Sans Mono, monospace" font-size="18">751</text>
+<text x="715" y="226" text-anchor="end" fill="#e6edf3" font-family="DejaVu Sans Mono, monospace" font-size="18">333.56 s</text>
+<text x="810" y="226" text-anchor="middle" fill="#7ee787" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700">A</text>
+<text x="965" y="226" text-anchor="end" fill="#79c0ff" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700">-27.1%</text>
+<text x="52" y="258" text-anchor="start" fill="#8b949e" font-family="DejaVu Sans Mono, monospace" font-size="18"></text>
+<text x="132" y="258" text-anchor="start" fill="#e6edf3" font-family="DejaVu Sans Mono, monospace" font-size="18">Spark base</text>
+<text x="430" y="258" text-anchor="end" fill="#e6edf3" font-family="DejaVu Sans Mono, monospace" font-size="18">956</text>
+<text x="555" y="258" text-anchor="end" fill="#e6edf3" font-family="DejaVu Sans Mono, monospace" font-size="18">1,008</text>
+<text x="715" y="258" text-anchor="end" fill="#e6edf3" font-family="DejaVu Sans Mono, monospace" font-size="18">462.17 s</text>
+<text x="810" y="258" text-anchor="middle" fill="#7ee787" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700">A</text>
+<text x="965" y="258" text-anchor="end" fill="#79c0ff" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700"></text>
+<line x1="52" y1="276" x2="988" y2="276" stroke="#21262d"/>
+<text x="52" y="300" text-anchor="start" fill="#8b949e" font-family="DejaVu Sans Mono, monospace" font-size="18">1235</text>
+<text x="132" y="300" text-anchor="start" fill="#7ee787" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700">Thinkingless</text>
+<text x="430" y="300" text-anchor="end" fill="#7ee787" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700">505</text>
+<text x="555" y="300" text-anchor="end" fill="#e6edf3" font-family="DejaVu Sans Mono, monospace" font-size="18">562</text>
+<text x="715" y="300" text-anchor="end" fill="#e6edf3" font-family="DejaVu Sans Mono, monospace" font-size="18">255.63 s</text>
+<text x="810" y="300" text-anchor="middle" fill="#7ee787" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700">A</text>
+<text x="965" y="300" text-anchor="end" fill="#79c0ff" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700">-63.6%</text>
+<text x="52" y="332" text-anchor="start" fill="#8b949e" font-family="DejaVu Sans Mono, monospace" font-size="18"></text>
+<text x="132" y="332" text-anchor="start" fill="#e6edf3" font-family="DejaVu Sans Mono, monospace" font-size="18">Spark base</text>
+<text x="430" y="332" text-anchor="end" fill="#e6edf3" font-family="DejaVu Sans Mono, monospace" font-size="18">1,387</text>
+<text x="555" y="332" text-anchor="end" fill="#e6edf3" font-family="DejaVu Sans Mono, monospace" font-size="18">1,433</text>
+<text x="715" y="332" text-anchor="end" fill="#e6edf3" font-family="DejaVu Sans Mono, monospace" font-size="18">637.63 s</text>
+<text x="810" y="332" text-anchor="middle" fill="#7ee787" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700">A</text>
+<text x="965" y="332" text-anchor="end" fill="#79c0ff" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700"></text>
+<line x1="52" y1="350" x2="988" y2="350" stroke="#21262d"/>
+<text x="52" y="374" text-anchor="start" fill="#8b949e" font-family="DejaVu Sans Mono, monospace" font-size="18">1236</text>
+<text x="132" y="374" text-anchor="start" fill="#7ee787" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700">Thinkingless</text>
+<text x="430" y="374" text-anchor="end" fill="#7ee787" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700">1,464</text>
+<text x="555" y="374" text-anchor="end" fill="#e6edf3" font-family="DejaVu Sans Mono, monospace" font-size="18">1,506</text>
+<text x="715" y="374" text-anchor="end" fill="#e6edf3" font-family="DejaVu Sans Mono, monospace" font-size="18">668.31 s</text>
+<text x="810" y="374" text-anchor="middle" fill="#7ee787" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700">A</text>
+<text x="965" y="374" text-anchor="end" fill="#79c0ff" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700">-9.0%</text>
+<text x="52" y="406" text-anchor="start" fill="#8b949e" font-family="DejaVu Sans Mono, monospace" font-size="18"></text>
+<text x="132" y="406" text-anchor="start" fill="#e6edf3" font-family="DejaVu Sans Mono, monospace" font-size="18">Spark base</text>
+<text x="430" y="406" text-anchor="end" fill="#e6edf3" font-family="DejaVu Sans Mono, monospace" font-size="18">1,609</text>
+<text x="555" y="406" text-anchor="end" fill="#e6edf3" font-family="DejaVu Sans Mono, monospace" font-size="18">1,675</text>
+<text x="715" y="406" text-anchor="end" fill="#e6edf3" font-family="DejaVu Sans Mono, monospace" font-size="18">723.23 s</text>
+<text x="810" y="406" text-anchor="middle" fill="#7ee787" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700">A</text>
+<text x="965" y="406" text-anchor="end" fill="#79c0ff" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700"></text>
+<line x1="52" y1="432" x2="988" y2="432" stroke="#30363d"/>
+<text x="52" y="466" fill="#7ee787" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700">Mean across seeds 1234–1236  (all 6/6 chose option A)</text>
+<text x="52" y="496" fill="#e6edf3" font-family="DejaVu Sans Mono, monospace" font-size="17">Reasoning tokens:    888.7 vs 1317.3   (32.5% fewer)</text>
+<text x="52" y="522" fill="#e6edf3" font-family="DejaVu Sans Mono, monospace" font-size="17">Total tokens:        939.7 vs 1372.0   (31.5% fewer)</text>
+<text x="52" y="548" fill="#e6edf3" font-family="DejaVu Sans Mono, monospace" font-size="17">Generation time:    419.2 s vs  607.7 s  (31.0% faster)</text>
+<text x="52" y="582" fill="#8b949e" font-family="DejaVu Sans Mono, monospace" font-size="14">Seed 1236 base used cap 3,072; first 1,536 token IDs match results/base-1236.json.</text>
+</svg>
