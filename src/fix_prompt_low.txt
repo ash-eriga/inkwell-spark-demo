@@ -1,7 +1,0 @@
-Inkwell Rust CLI bug: `inkwell run A -p B` silently discards A and runs B on the GPU.
-Inside parse_run_opts (returns Result<CliRunOpts, CliError>), prompt is &mut Option<String>.
-Replace this match arm:
-"--prompt" | "-p" => *prompt = Some(next_val(args, &mut index, arg)?),
-with an arm that rejects an already supplied prompt with CliError::Usage(String), otherwise keeps the same next_val assignment.
-Use prompt.is_some() for the check. CliError::Usage holds a String: call .to_string() on the message.
-Return only the replacement match arm in a rust code fence.

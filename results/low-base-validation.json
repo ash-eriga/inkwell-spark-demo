@@ -1,8 +1,0 @@
-{
-  "result_json": "results/low-base-1234.json",
-  "extracted_arm": "            \"--prompt\" | \"-p\" => *prompt = Some(next_val(args, &mut index, arg)?),\n\n            We need to replace it with an arm that checks if a prompt is already supplied. Use `prompt.is_some()` for the check. The arm should reject with `CliError::Usage(String)` if already supplied, otherwise keep the same `next_val` assignment. So:\n\n            \"--prompt\" | \"-p\" => {\n                if prompt.is_some() {\n                    Err(CliError::Usage(String::from(\"prompt already supplied\")))\n                } else {\n                    *prompt = Some(next_val(args, &mut index, arg)?)\n                }\n            }",
-  "exit": 101,
-  "test_result": null,
-  "regression_tests": [],
-  "log": "results/low-base-tests.txt"
-}
