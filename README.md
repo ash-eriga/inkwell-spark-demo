@@ -1,5 +1,7 @@
 # [HER Hack-Astron #9] [Spark × SkillHub] Inkwell silent prompt overwrite: fix choice with 32.5% less reasoning
 
+**Published entry:** [Hugging Face Discussion](https://huggingface.co/Ash-Eriga/Spark-X2.6-4B-Thinkingless/discussions/1) · [GitHub registration comment](https://github.com/XHToken/Spark-X2.6/discussions/35#discussioncomment-20576444)
+
 ## Project and track
 
 On-device deployment. A developer wrapping [Inkwell](https://github.com/ash-eriga/inkwell/tree/4abacdee2f6ef9e0ccfd02ee3b8f3245606a1c44) in a script can accidentally supply both a positional question and a default `-p` prompt. Instead of failing, the original CLI silently discarded the first question, ran a 35B model and returned success. A script could accept the wrong answer.
